@@ -1,0 +1,15 @@
+create table if not exists cowork_session_audit_handler(
+audit_handler_id bigint not null,
+session_id bigint null,
+user_id bigint null,
+audit_event_type varchar(255) null,
+audit_description varchar(255) null,
+event_timestamp varchar(255) null,
+ip_address varchar(255) null,
+device_type varchar(255) null,
+browser_info varchar(255) null,
+geo_location varchar(255) null,
+risk_level varchar(255) null,
+handled_by varchar(255) null,
+handled_timestamp varchar(255) null,
+constraint cowork_session_audit_handler_pk primary key(audit_handler_id));
